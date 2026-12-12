@@ -1,0 +1,39 @@
+# Local study inputs, checkouts, runs and exports
+/data/
+/outputs/
+/openclaw/
+/.tmp/
+/secrets/
+/docs/
+/test_tasks/
+/special_tasks/
+.openclaw/
+.env
+.env.*
+*.env
+*.log
+
+# Dependencies and caches
+node_modules/
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Avoid committing data or rendered artifacts outside their usual directories
+*.json
+!/package.json
+!/package-lock.json
+*.jsonl
+*.ndjson
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.sqlite*
+*.pdf
+*.png
+*.zip
+*.tar*
+*.gz

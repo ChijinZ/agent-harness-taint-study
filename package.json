@@ -1,0 +1,20 @@
+{
+  "name": "agent-harness-taint-study",
+  "private": true,
+  "description": "Analysis and experiment scripts for the OpenClaw input surface study",
+  "scripts": {
+    "analyze": "node src/analyze_external_inputs_taint.js",
+    "test": "python3 -m unittest discover -s tests -v",
+    "rq1": "npm run analyze && npm run rq1:reports",
+    "rq1:reports": "python3 -m experiments.rq1.paths && python3 -m experiments.rq1.matrix",
+    "rq2": "python3 -m experiments.rq2.collect",
+    "rq2:regular": "node experiments/rq2/regular.js",
+    "rq2:special": "node experiments/rq2/special.js",
+    "rq2:summarize": "python3 -m experiments.rq2.summarize",
+    "rq3": "python3 -m experiments.rq3.history",
+    "export": "python3 -m experiments.reports.export"
+  },
+  "dependencies": {
+    "ts-morph": "13.0.3"
+  }
+}
